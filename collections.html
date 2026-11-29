@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saree Collections by Fabric and Occasion | SilkDrape Kanchipuram</title>
+  <meta name="description" content="Filter SilkDrape sarees by fabric (Kanchipuram silk, Banarasi, cotton, linen) and by occasion. Prices in rupees, weights in grams, every piece handwoven.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme'), d = localStorage.getItem('dir');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+        if (d === 'rtl' || d === 'ltr') document.documentElement.setAttribute('dir', d);
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-collections">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead" data-header>
+    <div class="wrap masthead__top">
+      <a class="logo" href="index.html" aria-label="SilkDrape home">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="19" cy="6.500" r="3.600" fill="currentColor"/>
+          <path fill="currentColor" d="M14 12.500c3-1.500 7-1.500 10 0l2.500 8-3 1.200L25 36H10l3.500-15.500-2.300-1z"/>
+          <path fill="none" stroke="var(--bg)" stroke-width="1.500" stroke-linecap="round" d="M24 12.500C21 18 16 21 11.500 21.500M17 24v12M21 23.500V36"/>
+          <path fill="#c9a24a" d="M10 33.500h15V36H10z"/>
+          <path fill="currentColor" d="M24.500 13c4 3 6 8 5.500 15l-3.500 1c.500-6-1-10-4-13z"/>
+        </svg>
+        <span class="logo__text">SilkDrape<small>Kanchipuram</small></span>
+      </a>
+      <div class="masthead__navrow">
+        <div class="wrap">
+          <nav class="nav" data-nav-list id="site-nav" aria-label="Main">
+            <div class="nav__drop" data-dropdown>
+              <button class="nav__link" type="button" data-nav="home" data-dropdown-toggle aria-expanded="false">The Loom House
+                <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.500 4.500 6 8l3.500-3.500" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav__menu">
+                <a href="index.html">Silk &amp; Cotton Weaves</a>
+                <a href="home2.html">Wedding Trousseau</a>
+              </div>
+            </div>
+            <a class="nav__link" href="collections.html" data-nav="collections" aria-current="page">Saree Collections</a>
+            <a class="nav__link" href="bridal-sarees.html" data-nav="bridal">Bridal Sarees</a>
+            <a class="nav__link" href="about.html" data-nav="about">Our Weavers</a>
+            <a class="nav__link" href="contact.html" data-nav="contact">Visit the Showroom</a>
+            <a class="btn btn--solid nav__cta" href="contact.html#visit">Book a Showroom Visit</a>
+          </nav>
+        </div>
+      </div>
+      <div class="masthead__tools">
+        <button class="tool tool--dir" type="button" data-dir-toggle aria-label="Switch between left-to-right and right-to-left layout" title="Switch layout direction">
+          <span class="tool__ltr">LTR</span><span class="tool__rtl">RTL</span>
+        </button>
+        <button class="tool tool--icon" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" d="M20 14.500A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></g></svg>
+        </button>
+      </div>
+      <div class="masthead__end">
+        <a class="btn btn--solid masthead__cta" href="contact.html#visit">Book a Showroom Visit</a>
+        <button class="tool tool--icon menu-btn" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+<section class="page-hero">
+      <div class="wrap page-hero__inner">
+        <p class="crumbs"><a href="index.html">The Loom House</a><span aria-hidden="true">◆</span>Saree Collections</p>
+        <h1>Saree collections</h1>
+        <p>Filter by fabric, then by where you plan to wear it.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap catalogue">
+        <div class="filters" data-saree-filter>
+          <div class="filters__group" data-group="fabric">
+            <span class="filters__label" id="f-fabric">Fabric</span>
+            <div class="filters__opts" role="group" aria-labelledby="f-fabric">
+              <button type="button" data-value="all" aria-pressed="true">All fabrics</button>
+              <button type="button" data-value="kanchi" aria-pressed="false">Kanchipuram silk</button>
+              <button type="button" data-value="banarasi" aria-pressed="false">Banarasi</button>
+              <button type="button" data-value="cotton" aria-pressed="false">Cotton</button>
+              <button type="button" data-value="linen" aria-pressed="false">Linen</button>
+            </div>
+          </div>
+          <div class="filters__group" data-group="occasion">
+            <span class="filters__label" id="f-occasion">Occasion</span>
+            <div class="filters__opts" role="group" aria-labelledby="f-occasion">
+              <button type="button" data-value="all" aria-pressed="true">Any occasion</button>
+              <button type="button" data-value="wedding" aria-pressed="false">Wedding</button>
+              <button type="button" data-value="festival" aria-pressed="false">Festival and pooja</button>
+              <button type="button" data-value="daily" aria-pressed="false">Office and daily</button>
+            </div>
+          </div>
+          <p class="filters__count" data-count aria-live="polite">Showing 8 of 8 sarees</p>
+        </div>
+
+        <div class="catalogue__list">
+        <div class="sarees">
+          <article class="saree" data-fabric="kanchi" data-occasion="wedding">
+            <img src="images/saree-01.jpg" alt="Arakku red Kanchipuram silk saree with a wide gold korvai border, folded to show the pallu" width="800" height="1066">
+            <div class="saree__body">
+              <p class="saree__type">Kanchipuram silk · Wedding</p>
+              <h2>Arakku Korvai</h2>
+              <p class="saree__spec">Pure zari, 880 g, annapakshi border</p>
+              <p class="saree__foot"><strong>₹42,500</strong><a href="contact.html#visit">Ask to see it</a></p>
+            </div>
+          </article>
+          <article class="saree" data-fabric="kanchi" data-occasion="festival wedding">
+            <img src="images/saree-02.jpg" alt="Peacock blue-green Kanchipuram silk saree with small gold checks and a magenta border" width="800" height="1066">
+            <div class="saree__body">
+              <p class="saree__type">Kanchipuram silk · Festival</p>
+              <h2>Mayil Kattam</h2>
+              <p class="saree__spec">Pure zari checks, 720 g, contrast pallu</p>
+              <p class="saree__foot"><strong>₹18,900</strong><a href="contact.html#visit">Ask to see it</a></p>
+            </div>
+          </article>
+          <article class="saree" data-fabric="banarasi" data-occasion="wedding">
+            <img src="images/saree-03.jpg" alt="Midnight blue Banarasi silk saree with silver floral brocade across the body" width="800" height="1066">
+            <div class="saree__body">
+              <p class="saree__type">Banarasi · Wedding</p>
+              <h2>Neel Jangla</h2>
+              <p class="saree__spec">Katan silk brocade, 690 g, silver zari</p>
+              <p class="saree__foot"><strong>₹31,000</strong><a href="contact.html#visit">Ask to see it</a></p>
+            </div>
+          </article>
+          <article class="saree" data-fabric="banarasi" data-occasion="festival">
+            <img src="images/saree-04.jpg" alt="Rose pink Banarasi silk saree with small gold butta motifs and a narrow border" width="800" height="1066">
+            <div class="saree__body">
+              <p class="saree__type">Banarasi · Festival</p>
+              <h2>Gulabi Butidar</h2>
+              <p class="saree__spec">Tested zari buttas, 580 g, soft fall</p>
+              <p class="saree__foot"><strong>₹14,600</strong><a href="contact.html#visit">Ask to see it</a></p>
+            </div>
+          </article>
+          <article class="saree" data-fabric="cotton" data-occasion="daily">
+            <img src="images/saree-05.jpg" alt="Mustard yellow Kanchi cotton saree with a maroon temple border, neatly folded" width="800" height="1066">
+            <div class="saree__body">
+              <p class="saree__type">Cotton · Office and daily</p>
+              <h2>Gopuram Cotton</h2>
+              <p class="saree__spec"><bdi>100s count, 410 g, thread temple border</bdi></p>
+              <p class="saree__foot"><strong>₹1,850</strong><a href="contact.html#visit">Ask to see it</a></p>
+            </div>
+          </article>
+          <article class="saree" data-fabric="cotton" data-occasion="festival daily">
+            <img src="images/saree-06.jpg" alt="Bottle green Kanchi cotton saree with fine gold zari checks and a red border" width="800" height="1066">
+            <div class="saree__body">
+              <p class="saree__type">Cotton · Festival and pooja</p>
+              <h2>Zari Kattam Cotton</h2>
+              <p class="saree__spec"><bdi>80s count, 440 g, half-fine zari checks</bdi></p>
+              <p class="saree__foot"><strong>₹3,400</strong><a href="contact.html#visit">Ask to see it</a></p>
+            </div>
+          </article>
+          <article class="saree" data-fabric="linen" data-occasion="daily">
+            <img src="images/saree-07.jpg" alt="Ivory linen saree with a thin gold zari edge, loosely folded on a wooden bench" width="800" height="1066">
+            <div class="saree__body">
+              <p class="saree__type">Linen · Office and daily</p>
+              <h2>Ivory Zari Edge</h2>
+              <p class="saree__spec"><bdi>120 lea linen, 430 g, zari selvedge</bdi></p>
+              <p class="saree__foot"><strong>₹3,200</strong><a href="contact.html#visit">Ask to see it</a></p>
+            </div>
+          </article>
+          <article class="saree" data-fabric="linen" data-occasion="festival daily">
+            <img src="images/saree-08.jpg" alt="Indigo linen saree with white jamdani motifs woven into the pallu" width="800" height="1066">
+            <div class="saree__body">
+              <p class="saree__type">Linen · Festival</p>
+              <h2>Indigo Jamdani Linen</h2>
+              <p class="saree__spec">Hand-inlaid motifs, 460 g, tasselled pallu</p>
+              <p class="saree__foot"><strong>₹5,600</strong><a href="contact.html#visit">Ask to see it</a></p>
+            </div>
+          </article>
+        </div>
+        <p class="sarees__empty" data-empty hidden>No sarees on this page match both filters. The showroom holds over 1,200 pieces, so <a href="contact.html#visit">ask us</a> and we will send photographs of what is on the shelf.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--alt">
+      <div class="wrap tagdemo">
+        <div class="tag" aria-label="Sample SilkDrape price tag">
+          <p class="tag__no">Tag no. KS 24 0817</p>
+          <p class="tag__name">Arakku Korvai</p>
+          <dl>
+            <div><dt>Fabric</dt><dd>Kanchipuram silk, 3-ply</dd></div>
+            <div><dt>Zari</dt><dd>Pure, 42% silver</dd></div>
+            <div><dt>Weight</dt><dd><bdi>880 g</bdi></dd></div>
+            <div><dt>Loom</dt><dd>No. 17, K. Murugesan</dd></div>
+            <div><dt>Finished</dt><dd>October 2026</dd></div>
+          </dl>
+          <p class="tag__price">₹42,500 <span>fixed price, GST included</span></p>
+        </div>
+        <div>
+          <div class="head head--start">
+            <p class="kicker">Reading the tag</p>
+            <h2>Every price tag tells you what you are paying for</h2>
+            <p>Silk sarees are priced mostly by weight and zari. Our tags print both, so two sarees can be compared fairly.</p>
+          </div>
+          <ul class="rows">
+            <li><h3>Weight in grams</h3><p>More silk and more zari mean more weight. A bridal saree under 700 g is unlikely to be pure zari.</p></li>
+            <li><h3>Zari grade</h3><p>Pure zari is silver thread plated with gold. Tested and half-fine zari cost less and are marked as such.</p></li>
+            <li><h3>Loom and weaver</h3><p>The loom number matches the signed card in the box and our register in the showroom.</p></li>
+            <li><h3>Fixed price</h3><p>The printed price is the price for everyone. We do not mark up to bargain down.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap videocall">
+        <div class="videocall__body">
+          <p class="kicker">Cannot come to Kanchipuram?</p>
+          <h2>See the shelves on a 30-minute video call</h2>
+          <p>Tell us the fabric, occasion and budget. A counter assistant pulls twelve to fifteen sarees before the call, drapes each one on camera in daylight and couriers your choice the next morning.</p>
+          <ul class="ticks">
+            <li>Free, every day between 10 am and 6 pm IST</li>
+            <li>WhatsApp, Google Meet or FaceTime</li>
+            <li>Seven-day return if the shade looks different at home</li>
+          </ul>
+          <a class="btn btn--solid" href="contact.html#visit">Request a Video Call</a>
+        </div>
+        <div class="videocall__media reveal">
+          <img src="images/video-call.jpg" alt="An assistant showing a silk saree to a phone on a tripod" width="1000" height="1200">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__border" aria-hidden="true"></div>
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="index.html" aria-label="SilkDrape home">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="19" cy="6.500" r="3.600" fill="currentColor"/>
+            <path fill="currentColor" d="M14 12.500c3-1.500 7-1.500 10 0l2.500 8-3 1.200L25 36H10l3.500-15.500-2.300-1z"/>
+            <path fill="none" stroke="var(--footer-bg)" stroke-width="1.500" stroke-linecap="round" d="M24 12.500C21 18 16 21 11.500 21.500M17 24v12M21 23.500V36"/>
+            <path fill="#c9a24a" d="M10 33.500h15V36H10z"/>
+            <path fill="currentColor" d="M24.500 13c4 3 6 8 5.500 15l-3.500 1c.500-6-1-10-4-13z"/>
+          </svg>
+          <span class="logo__text">SilkDrape<small>Kanchipuram</small></span>
+        </a>
+        <p>A saree showroom on Gandhi Road, Kanchipuram, with 46 weaver families on its own looms. Every silk saree leaves with a Silk Mark tag and the weaver's signed card.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.800"><rect x="3.500" y="3.500" width="17" height="17" rx="4.500"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.200" cy="6.800" r="1.200" fill="currentColor"/></svg></a>
+          <a href="https://x.com/" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.750 3h3.070l-6.700 7.660L22 21h-6.170l-4.830-6.320L5.470 21H2.400l7.170-8.190L2 3h6.330l4.370 5.780L17.750 3zm-1.080 16.170h1.700L7.400 4.740H5.580l11.090 14.430z"/></svg></a>
+          <a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.500 21v-7.500h2.500l.400-3h-2.900V8.600c0-.900.300-1.500 1.600-1.500h1.400V4.400c-.700-.100-1.400-.150-2.200-.150-2.300 0-3.800 1.400-3.800 3.900v2.350H8v3h2.500V21h3z"/></svg></a>
+          <a href="https://wa.me/914427224180" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round" d="M4 20l1.200-4.300A8 8 0 1 1 8.400 19L4 20z"/><path fill="currentColor" d="M9.300 8.200c.200-.400.400-.400.700-.400h.500c.200 0 .400.100.500.400l.700 1.600c.100.200 0 .400-.100.600l-.500.600c.600 1.100 1.500 2 2.700 2.600l.700-.800c.200-.200.400-.200.600-.100l1.500.700c.300.100.400.300.400.500 0 .900-.700 1.700-1.700 1.800-2.900.200-6.300-3-6.500-5.900 0-.600.200-1.200.500-1.600z"/></svg></a>
+        </div>
+      </div>
+      <nav aria-label="Sarees">
+        <h2 class="footer__title">Sarees</h2>
+        <ul>
+          <li><a href="collections.html#kanchi">Kanchipuram silk</a></li>
+          <li><a href="collections.html#banarasi">Banarasi</a></li>
+          <li><a href="collections.html#cotton">Cotton</a></li>
+          <li><a href="collections.html#linen">Linen</a></li>
+          <li><a href="bridal-sarees.html">Bridal sarees</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Showroom">
+        <h2 class="footer__title">Showroom</h2>
+        <ul>
+          <li><a href="about.html">Our weavers</a></li>
+          <li><a href="home2.html">Wedding trousseau</a></li>
+          <li><a href="index.html#services">Blouse stitching and care</a></li>
+          <li><a href="contact.html#visit">Video-call shopping</a></li>
+          <li><a href="contact.html">Directions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer__title">Visit us</h2>
+        <address>
+          <bdi>27 Gandhi Road, near Kamakshi Amman Temple</bdi><br>Kanchipuram, Tamil Nadu 631501<br>
+          <a href="tel:+914427224180">+91 44 2722 4180</a><br>
+          <a href="mailto:namaste@silkdrape.in">namaste@silkdrape.in</a>
+        </address>
+        <p class="footer__hours">Open every day, <bdi>9:30 am to 8:30 pm</bdi><br>Bridal appointments, <bdi>10:00 am to 6:00 pm</bdi></p>
+      </div>
+    </div>
+    <div class="wrap footer__base">
+      <p>© <span data-year>2026</span> SilkDrape Silks, Kanchipuram. GSTIN 33AAKFS4180L1Z6.</p>
+      <p>Handwoven sarees vary slightly in shade and weight. Prices include GST.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" data-to-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <script src="js/main.js"></script>
+</body>
+</html>
